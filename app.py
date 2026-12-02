@@ -17,7 +17,7 @@ from google import genai
 TEN_CONG_TY = "Vietnam Airline"
 TEN_BOT = "VA Bot"
 TRANG_THAI = "Trợ lý AI · Hỗ trợ chính sách & thủ tục bay 24/7"
-LOI_CHAO = "Chào bạn, mình là VA Bot, trợ lý AI của Vietnam . Mình có thể hỗ trợ giải đáp thông tin về đặt vé, hành lý, làm thủ tục."
+LOI_CHAO = "Chào bạn, mình là VA Bot, trợ lý AI của Vietnam Airline . Mình có thể hỗ trợ giải đáp thông tin về đặt vé, hành lý, làm thủ tục."
 CAU_HOI_GOI_Y = [
     "Vé phổ thông nội địa được mang bao nhiêu kg hành lý?",
     "Thời hạn làm thủ tục check-in online trước bao lâu?",
